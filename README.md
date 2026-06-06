@@ -25,8 +25,8 @@ This project is based on the research paper: *Fast continuous streaming sort in 
 
 ## How to Run the Program
 
-**Prerequisites:** Ensure you have Python installed on your computer.
+You must have Python installed on your computer.
 
-1. Install any required dependencies (if you haven't already):
+1. Install any required dependencies (if haven't already):
    ```bash
    pip install -r requirements.txt
